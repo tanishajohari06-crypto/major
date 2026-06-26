@@ -1,0 +1,19 @@
+# Multimodal Emotion Analyzer — dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core ML ────────────────────────────────────────────────────────────────
+torch>=2.1.0
+transformers>=4.38.0
+# If you have an NVIDIA GPU, install the matching torch+cuda wheel instead:
+# https://pytorch.org/get-started/locally/
+
+# ── Audio I/O ──────────────────────────────────────────────────────────────
+sounddevice>=0.4.6
+numpy>=1.24.0
+librosa>=0.10.1
+
+# ── Speech-to-text  (uses free Google Web Speech API, no key required) ────
+SpeechRecognition>=3.10.1
+
+# ── GUI ────────────────────────────────────────────────────────────────────
+customtkinter>=5.2.2
